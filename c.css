@@ -1,0 +1,356 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    font-family:Arial, Helvetica, sans-serif;
+    list-style: none;
+}
+h1
+{
+    color: #ff0000;
+    font-size: 50px;
+}
+body
+{
+    min-height: 100vh;
+    background: url(scary\ wallpaper\ desketop\ qfor\ Hangman.jpg);
+    background-repeat:no-repeat; 
+     background-size: cover;
+}
+header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 150px;
+    background: #5075809e;
+    color: aliceblue;
+    box-shadow: 0px -2px 20px 0px white;
+    backdrop-filter: blur(4px);
+}
+
+header p
+{
+    font-size: 18px;
+    font-weight: 600;
+}
+header p span
+{
+    color: rgb(255,37,37);
+
+}
+section
+{
+    /* background: #c5432e4d;
+    backdrop-filter: blur(3px); */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 150px;
+    margin-top: 40px;
+}
+section .word ul
+{
+    display: flex;
+    backdrop-filter: blur(5px);
+    font-size: 20px;
+    border: 2px solid red;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    max-width: 400px;
+    width: 100%;
+    padding: 20px;
+}
+section .word ul li
+{
+    margin: 5px;
+    background: #6495ed;
+    padding: 5px;
+    /* border-radius: 20px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30px;
+    width: 30px;
+    font-size: 20px;
+    transition: .2s ease;
+    cursor: pointer;
+    border: 2px solid #6495ed;
+}
+section .word ul li.clicked
+{
+    border: 2px solid red;
+    background: transparent;
+    backdrop-filter: blur(3px);
+    /* border: 2px solid #6495ed; */
+    cursor: no-drop !important;
+    pointer-events: none;
+}
+section .word ul.no
+{
+    cursor: no-drop !important;
+    pointer-events: none;
+}
+section .word ul li:hover
+{
+    transform: translateY(-4px);
+    opacity: .8;
+}
+/* ////////////////////// */
+section .man
+{
+    max-width: 400px;
+    border: 2px solid red;
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+    backdrop-filter: blur(5px);
+}
+section .man>div
+{
+    position: relative;
+} 
+section .man .stand
+{
+    width: 180px;
+    height:5px;
+    background: rgb(255, 255, 255);
+}
+section .man .stick
+{
+    width:5px;
+    height: 290px;
+    background: #ffffff;
+    margin-left: 30px;
+    position: relative;
+}
+section .man .stickleft
+{
+    width: 130px;
+    height: 5px;
+    background: rgb(255, 255, 255);
+    position: absolute;
+    top: 0;
+    left: 30px;
+}
+section .man .headsti
+{
+    width: 5px;
+    height: 60px;
+    background: #ffffff;
+    position: absolute;
+    top: 0;
+    left: 155px;
+}
+section .man .head
+{
+    width: 70px;
+    height: 70px;
+    border: 2px dashed white;
+    position: absolute;
+    background: rgb(100 149 237);
+    border-radius: 50%;
+    top: 59px;
+    left: 122px;
+    opacity: 0;
+    transition: .3s ease;
+}
+section .man.wrg1 .head
+{
+    opacity: 1;
+}
+section .man .body
+{
+    width: 5px;
+    height: 71px;
+    background: rgb(100 149 237);
+    position: absolute;
+    left: 155px;
+    bottom: 96px;
+    opacity: 0;
+    transition: .3s ease;
+}
+section .man.wrg2 .body
+{
+    opacity: 1;
+}
+.arm1
+{
+    width: 5px;
+    height: 70px;
+    background: rgb(100 149 237);
+    position: absolute;
+    left: 175px;
+    bottom: 98px;
+    transform: rotateZ(145deg);
+    opacity: 0;
+    transition: .3s ease;
+}
+section .man.wrg3 .arm1
+{
+    opacity: 1;
+}
+.arm2
+{
+    width: 5px;
+    height: 70px;
+   background: rgb(100 149 237);
+    position: absolute;
+    left: 134px;
+    bottom: 98px;
+    transform: rotateZ(217deg);
+    opacity: 0;
+    transition: .3s ease;
+}
+section .man.wrg4 .arm2
+{
+    opacity: 1;
+}
+.foot1
+{
+    width: 5px;
+    height: 70px;
+    background: rgb(100 149 237);
+    position: absolute;
+    left: 174px;
+    bottom: 34px;
+    transform: rotateZ(145deg);
+    opacity: 0;
+    transition: .3s ease;
+}
+section .man.wrg5 .foot1
+{
+    opacity: 1;
+}
+.foot2
+{
+width: 5px;
+    height: 70px;
+    background: rgb(100 149 237);
+    position: absolute;
+    left: 134px;
+    bottom: 34px;
+    transform: rotateZ(217deg);
+    opacity: 0;
+    transition: .3s ease;
+}
+section .man.wrg6 .foot2
+{
+    opacity: 1;
+}
+footer .realword
+{
+    background: #31374361;
+    backdrop-filter: brightness(0.5);
+    color: aliceblue;
+    box-shadow: 0px -2px 20px 0px white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    border: 2px solid white;
+    width: fit-content;
+    margin: 50px auto;
+    box-shadow: 0px 1px 10px 1px white;
+
+}
+footer .realword span
+{
+    padding: 10px 15px;
+    font-size: 20px;
+    margin: 10px;
+    display: block;
+    color: white;
+    width: 20px;
+    height: 30px;
+    /* border-bottom: 2px solid red; */
+    text-align: center;
+    backdrop-filter: blur(3px);
+    border-width:3px;
+    border-color:white white red white ;
+    border-style: solid;
+}
+footer span.space
+{
+    background-color: #ff0000;
+    width: 20px;
+    border: none;
+    height: 3px;
+    display: block;
+    padding: 0px;
+}
+footer .made
+{
+    backdrop-filter: blur(2px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 150px;
+    background: #5075806d;
+    color: aliceblue;
+    font-size: 20px;
+    position: absolute;
+    top: 50%;
+    left: 98.5%;
+    transform: translate(-50%, 40%) rotate(-90deg);
+    width: fit-content;
+    border-radius: 20px 20px 0px 0px;
+}
+footer .made p
+{
+    width: 300px;
+}
+footer .made a
+{
+    /* display: block; */
+    font-weight: bold;
+    color:red;
+    cursor: pointer;
+    text-decoration:underline;
+    transition: .3s ease;
+}
+footer .made a:hover
+{
+    color: #6495ed;
+
+}
+.pop
+{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(.5);
+    transition: .5s ease;
+    padding: 20px;
+    background: #ff00008f;
+    width: 25%;
+    height: 25%;
+    display: flex
+;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    border-radius: 20px;
+    color: white;
+    backdrop-filter: blur(25px);
+    border: 2px solid white;
+    box-shadow: 3px 3px 20px 3px white;
+    opacity: 0;
+    z-index: -1;
+}
+.pop.active
+{
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+    z-index: 99;
+}
+.container.active
+{
+    min-height: 100vh;
+    backdrop-filter: blur(25px);
+}
